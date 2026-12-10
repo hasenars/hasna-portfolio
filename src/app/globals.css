@@ -1,0 +1,12 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+
+/* Palet aktif: "slate" (navy kalem, senada dengan foto). Ganti lewat data-theme di <html> (layout.tsx): "teal", "violet", atau "navy". */
+:root { --brand: 47 75 124; --brand-dark: 33 55 94; --brand-soft: 228 232 242; --accent: 196 154 82; --mist: 244 245 249; }
+:root[data-theme="teal"] { --brand: 15 118 110; --brand-dark: 17 94 89; --brand-soft: 204 251 241; --accent: 245 158 11; --mist: 240 253 250; }
+:root[data-theme="violet"] { --brand: 109 40 217; --brand-dark: 91 33 182; --brand-soft: 237 233 254; --accent: 236 72 153; --mist: 245 243 255; }
+:root[data-theme="navy"] { --brand: 30 58 138; --brand-dark: 23 37 84; --brand-soft: 219 234 254; --accent: 249 115 22; --mist: 241 245 249; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { @apply bg-white text-ink antialiased; }
+:focus-visible { outline: 2px solid rgb(var(--brand)); outline-offset: 2px; border-radius: 6px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { animation: none !important; transition: none !important; } }
